@@ -1,0 +1,39 @@
+/*body{
+    display: flex;
+    height: 100vh;
+    font-family:'Poppins', sans-serif;
+    background:#f5f7fa;
+    color:#1c1c1c;
+}*/
+
+form{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+form, input{
+    margin: 5px 0;
+    padding: 5px 5px;
+    outline: 0;
+    border: 1px solid black;
+    border-radius: 6px;
+}
+
+form input[type='submit']{
+    background-color: blue;
+    border: 0;
+    color: white;
+    margin-top: 15px;
+    padding: 6px 0;
+    text-align: center;
+}
+
+.contact{
+    padding-left: 35%;
+    padding-right: 25%;
+    padding-top: 5%;
+    padding-bottom: 0%;
+}
+
+
